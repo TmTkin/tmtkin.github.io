@@ -1,6 +1,5 @@
 const postsContainer = document.querySelector("#mastodon-posts");
-const accountStatusesUrl =
-  "https://fedibird.com/api/v1/accounts/115367695659103257/statuses?limit=3&exclude_replies=true&exclude_reblogs=true";
+const mastodonApiBase = "https://fedibird.com/api/v1";
 
 function extractPostText(html) {
   const parsed = new DOMParser().parseFromString(html, "text/html");
@@ -99,10 +98,21 @@ async function loadPosts() {
   if (!postsContainer) return;
 
   try {
-    const response = await fetch(accountStatusesUrl, {
-      headers: { Accept: "application/json" },
-    });
-    if (!response.ok) throw new Error("投稿を取得できませんでした");
+    const account = postsContainer.dataset.account;
+    const accountResponse = await fetch(
+      `${mastodonApiBase}/accounts/lookup?acct=${encodeURIComponent(account)}`,
+      { headers: { Accept: "application/json" } },
+    );
+    if (!accountResponse.ok) throw new Error("アカウントを取得できませんでした");
+
+    const { id: accountId } = await accountResponse.json();
+    const statusesResponse = await fetch(
+      `${mastodonApiBase}/accounts/${encodeURIComponent(accountId)}/statuses?limit=3&exclude_replies=true&exclude_reblogs=true`,
+      { headers: { Accept: "application/json" } },
+    );
+    if (!statusesResponse.ok) throw new Error("投稿を取得できませんでした");
+
+    const response = statusesResponse;
 
     const statuses = await response.json();
     const posts = statuses
