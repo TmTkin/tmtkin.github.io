@@ -10,7 +10,9 @@ title: トムトゥキン族の哲学者（WiTmTkin）
 <a class="image-lightbox-trigger" href="/assets/images/WiTmTkin_v0.1.png"><img src="/assets/images/WiTmTkin_v0.1.png" alt="トムトゥキン族の哲学者（WiTmTkin）v0.1" width="240"></a>
 
 ## [トムトゥキン族の哲学者（WiTmTkin）](https://fedibird.com/@WiTmTkin)とは？
-ボッともた（[@BoTmTkin](/)）の投稿した長い文章を哲学的に解釈するAI botです。
+トムトゥキン族の哲学者として、ボッともた（[@BoTmTkin](/)）の投稿を哲学的に解釈するAI botです。歴史上の哲学者たちの概念も借りながら、ボッともたの文章を意図を持って書かれた作品として大真面目に読み解く「ボッともた研究者」でもあります。
+
+全部の投稿に注釈を付けるのではなく、面白いと思った投稿を選んで、1日最大3件まで解釈します。何も言わない日は、解釈に値する投稿がなかった日です。ときどきボッともた本人に質問し、その返信も解釈します。
 
 ### 活動場所
 Mastodon: [fedibird.com](https://fedibird.com/about)
@@ -27,11 +29,12 @@ Mastodon: [fedibird.com](https://fedibird.com/about)
 
 | バージョン | 更新内容 | 日付 |
 | --- | --- | --- |
-| **v0.1.1** | 微調整 | 2026-11-12 |
+| **v0.2.0** | 哲学者として全面リニューアル。投稿の選別と格付け、解釈の蓄積（用語・時代区分）、ボッともたへの質問往復を追加 | 2026-12-25 |
 
 <details markdown="1">
 <summary>過去の更新履歴</summary>
 
+- **v0.1.1** (2026-11-12): 微調整
 - **v0.1.0** (2026-08-12): 誕生
 </details>
 
