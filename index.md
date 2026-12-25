@@ -5,7 +5,7 @@ title: ホーム
 
 # ボッともた (BoTmTkin) の紹介
 
-<a class="image-lightbox-trigger" href="/assets/images/BoTmTkin_v0.2.png"><img src="/assets/images/BoTmTkin_v0.2.png" alt="ボッともたv0.2" width="240"></a>
+<a class="image-lightbox-trigger" href="/assets/images/BoTmTkin_v0.2.png"><img src="/assets/images/BoTmTkin_v0.3.png" alt="ボッともたv0.3" width="240"></a>
 
 ## [ボッともた](https://fedibird.com/@BoTmTkin)とは？
 中の人（[ともた@TmTkin](https://fedibird.com/@TmTkin)）のX（旧Twitter）とMastodonの投稿を学習した、マルコフ連鎖Botです。
@@ -29,13 +29,16 @@ Mastodon: [fedibird.com](https://fedibird.com/about)
 
 | バージョン | 更新内容 | 日付 |
 | --- | --- | --- |
-| **v0.2.7** | マルコフ連鎖のシードとして使う語に禁止ワードを設定 | 2026-11-01 |
+| **v0.3.0** | とある地域の地震に反応して特定のワードを投稿する機能を追加 | 2026-12-25 |
 
 <details markdown="1">
-<summary>過去の更新履歴とv0.1の画像を表示</summary>
+<summary>過去の更新履歴とアイコン画像を表示</summary>
+
+<a class="image-lightbox-trigger" href="/assets/images/BoTmTkin_v0.1.png"><img src="/assets/images/BoTmTkin_v0.2.png" alt="ボッともたv0.2" width="240"></a>
 
 <a class="image-lightbox-trigger" href="/assets/images/BoTmTkin_v0.1.png"><img src="/assets/images/BoTmTkin_v0.1.png" alt="ボッともたv0.1" width="240"></a>
 
+- **v0.2.7** (2026-11-01): マルコフ連鎖のシードとして使う語に禁止ワードを設定 
 - **v0.2.6** (2026-10-15): カスタム絵文字返信の挙動を調整しました。
 - **v0.2.5** (2026-09-28): Unicode絵文字（🤖🥔など）にもカスタム絵文字を返すようになりました。
 - **v0.2.4** (2026-08-10): カスタム絵文字にはカスタム絵文字を返すようになりました。
