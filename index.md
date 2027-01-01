@@ -5,7 +5,7 @@ title: ホーム
 
 # ボッともた (BoTmTkin) の紹介
 
-<a class="image-lightbox-trigger" href="/assets/images/BoTmTkin_v0.2.png"><img src="/assets/images/BoTmTkin_v0.3.png" alt="ボッともたv0.3" width="240"></a>
+<a class="image-lightbox-trigger" href="/assets/images/BoTmTkin_v0.3.png"><img src="/assets/images/BoTmTkin_v0.3.png" alt="ボッともたv0.3" width="240"></a>
 
 ## [ボッともた](https://fedibird.com/@BoTmTkin)とは？
 中の人（[ともた@TmTkin](https://fedibird.com/@TmTkin)）のX（旧Twitter）とMastodonの投稿を学習した、マルコフ連鎖Botです。
