@@ -15,7 +15,8 @@ title: ホーム
 Mastodon: [fedibird.com](https://fedibird.com/about)
 
 ### 亜種Bot
-[トムトゥキン族の哲学者（WiTmTkin）](/witmtkin.html) 
+[トムトゥキン族の哲学者（WiTmTkin）](/witmtkin.html)  
+[トムトゥキン族の闇商人（LoTmTkin）](/lotmtkin.html)
 
 ### 最近の投稿
 
